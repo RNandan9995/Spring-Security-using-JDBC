@@ -1,0 +1,14 @@
+server:
+  port: 9091
+spring:
+  application:
+    name: 37-Spring-JBDC-Security
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    password: nandan
+    url: jdbc:mysql://localhost:3306/sbms
+    username: root
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
